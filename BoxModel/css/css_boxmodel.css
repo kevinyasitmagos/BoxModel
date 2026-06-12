@@ -1,0 +1,14 @@
+.caja {
+    width: 350px;
+    padding: 20px;
+    border: 2px;
+    background-color: rgb(80, 35, 202);
+    margin: 100px;
+}
+/*
+width: ancho del contenido.
+padding: espacio interno.
+border: borde de la caja.
+margin: espacio externo.
+background-color: color de fondo
+*/
